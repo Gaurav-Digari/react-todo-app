@@ -1,16 +1,94 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 📝 React To-Do List App
 
-Currently, two official plugins are available:
+A simple and clean To-Do List application built using ReactJS.
+This project helps users organize their daily tasks, manage task
+completion, and track pending and completed tasks.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This is my first ReactJS project, developed to apply the concepts
+learned during my ReactJS learning journey.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Add new tasks
+- Display tasks dynamically
+- Mark tasks as completed or pending
+- Filter tasks by All, Pending, and Completed
+- Display total, completed, and pending task counts
+- Prevent empty task submissions
+- Visual indication of completed tasks
+- Simple and clean user interface
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ReactJS
+- JavaScript (ES6+)
+- CSS3
+- HTML5
+- Vite
+- Git & GitHub
+
+## 📚 React Concepts Implemented
+
+- Functional Components
+- Props
+- useState Hook
+- State Management
+- Lifting State Up
+- Derived State
+- Controlled Components
+- Event Handling
+- Conditional Rendering
+- Dynamic Styling
+- Array Methods (map and filter)
+- Spread Operator
+
+## 📂 Component Structure
+
+- App.jsx — Main application and state management
+- Header.jsx — Application heading and task statistics
+- Task.jsx — Task input, filtering, and list management
+- DisplayTask.jsx — Individual task and completion handling
+- App.css — Application styling
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/react-todo-app.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd react-todo-app
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open http://localhost:5173 in your browser.
+
+## 📌 Project Status
+
+Version 1.0 — Initial release
+
+## 🎯 Learning Objective
+
+The main objective of this project is to strengthen my understanding
+of ReactJS fundamentals by building a practical application
+independently.
+
+---
+
+Built with ❤️ using ReactJS.
