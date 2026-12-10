@@ -1,12 +1,18 @@
 import { useState } from "react";
 
-export default function DisplayTask({task})
+export default function DisplayTask({task,setCompletedTask})
 {
    const [Completed,setCompleted]=useState(false)
    const handleClick=()=>
    {
-    setCompleted(!Completed)
-   }
+     if (Completed === false) {
+      setCompletedTask((prev) => prev + 1);
+    } else {
+      setCompletedTask((prev) => prev - 1);
+    }
+
+    setCompleted(!Completed);
+   };
 
    return(
     <div className="Container">
