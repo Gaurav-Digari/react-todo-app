@@ -1,26 +1,29 @@
-import { useState } from "react";
+export default function DisplayTask({ task, setAddTask }) {
+  const handleClick = () => {
+    setAddTask((prev) =>
+      prev.map((item) =>
+        item.id === task.id
+          ? { ...item, completed: !item.completed }
+          : item
+      )
+    );
+  };
 
-export default function DisplayTask({task,setCompletedTask})
-{
-   const [Completed,setCompleted]=useState(false)
-   const handleClick=()=>
-   {
-     if (Completed === false) {
-      setCompletedTask((prev) => prev + 1);
-    } else {
-      setCompletedTask((prev) => prev - 1);
-    }
-
-    setCompleted(!Completed);
-   };
-
-   return(
+  return (
     <div className="Container">
-        <div className={Completed? 'comcircle' : 'circle'}
-        onClick={handleClick}>
-            {Completed? '✔' : null}
-        </div>
-        <p onClick={handleClick} className={Completed? 'completed' :''}>{task}</p>
-    </div> 
-   )
+      <div
+        className={task.completed ? "comcircle" : "circle"}
+        onClick={handleClick}
+      >
+        {task.completed ? "✔" : null}
+      </div>
+
+      <p
+        onClick={handleClick}
+        className={task.completed ? "completed" : ""}
+      >
+        {task.name}
+      </p>
+    </div>
+  );
 }

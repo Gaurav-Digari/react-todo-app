@@ -1,19 +1,35 @@
 import { useState } from "react";
 import DisplayTask from "./DisplayTask";
-import { useEffect } from "react";
 
-export default function Task({ addtask, setAddTask, setCompletedTask }) {
+export default function Task({ addtask, setAddTask }) {
   const [input, setInput] = useState("");
 
   const handleInput = (event) => {
     setInput(event.target.value);
   };
   const Display = () => {
-    if (input) {
-      setAddTask([...addtask, input]);
+    if (input.trim()) {
+      setAddTask([
+        ...addtask,
+        {
+          id: addtask.length + 1,
+          name: input,
+          completed: false,
+        },
+      ]);
+
       setInput("");
     }
   };
+
+  const [filterType, setFilterType] = useState("all");
+
+  let filteredTasks = addtask;
+  if (filterType === "pending") {
+    filteredTasks = addtask.filter((item) => item.completed === false);
+  } else if (filterType === "completed") {
+    filteredTasks = addtask.filter((item) => item.completed === true);
+  }
   return (
     <div>
       <div className="add">
@@ -30,19 +46,21 @@ export default function Task({ addtask, setAddTask, setCompletedTask }) {
         </button>
       </div>
       <div className="tasknav">
-        <button className="btn" onClick={() => setFilterType("all")}>All</button>
+        <button className="tasknav" onClick={() => setFilterType("all")}>
+          All
+        </button>
 
-        <button className="btn" onClick={() => setFilterType("pending")}>Pending</button>
+        <button className="tasknav" onClick={() => setFilterType("pending")}>
+          Pending
+        </button>
 
-        <button className="btn" onClick={() => setFilterType("completed")}>Completed</button>
+        <button className="tasknav" onClick={() => setFilterType("completed")}>
+          Completed
+        </button>
       </div>
       <div>
-        {addtask.map((item, index) => (
-          <DisplayTask
-            key={index}
-            task={item}
-            setCompletedTask={setCompletedTask}
-          />
+        {filteredTasks.map((item) => (
+          <DisplayTask key={item.id} task={item} setAddTask={setAddTask} />
         ))}
       </div>
     </div>
