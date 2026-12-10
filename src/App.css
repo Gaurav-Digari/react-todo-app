@@ -1,0 +1,118 @@
+.fl {
+  display: flex;
+  flex-direction: column;
+}
+
+.heading{
+  margin-left: 10px;
+}
+.headerpara {
+  display: flex;
+  gap: 16px;
+  height: 11rem;
+  margin-left: 10px;
+  
+}
+
+.hp {
+background-color: #F1F5F9;
+  border-radius: 10px;
+  width: 20rem;
+  padding: 10px;
+  font-size: 2rem;
+}
+
+.add {
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
+}
+
+.taskinp {
+width: 55rem;
+  border-radius: 15px;
+  padding-left: 15px;
+  height: 4rem;
+  font-size: 2rem;
+  background-color: #F1F5F9;
+}
+
+.btn {
+border-radius: 20px;
+  margin-left: 1rem;
+  padding: 11px;
+  width: 8rem;
+  font-size: 1rem;
+  font-weight: 501;
+}
+
+.display
+{ 
+  display: flex;
+  flex-direction: column;
+}
+
+.itpara
+{
+  border: 1px solid black;
+  border-radius: 10px;
+  font-weight: 500;
+  padding-left: 10px;
+  padding-bottom: 20px;
+  margin-bottom: -4px;
+}
+
+.circle
+{
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid gray;
+  margin: 10px;
+  cursor: pointer;
+}
+
+.Container{
+  display: flex;
+  border: 1px solid black;
+  border-radius: 15px;
+  padding-left: 10px;
+  padding-top: 15px;
+  margin: 10px;
+  font-size: 17px;
+  width: 65rem;
+  background-color: #F1F5F9;
+}
+
+.completed{
+  text-decoration: line-through;
+  color: gray;
+  font-size: 17px;
+}
+
+.comcircle{
+height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  cursor: pointer;
+  background-color: green;
+  border-color: green;
+  color: white;
+  text-align: center;
+  font-size: 24px;
+  margin: 10px;
+}
+
+.Container p {
+  cursor: pointer;
+  width: fit-content;
+}
+
+.main{
+  background-color:#6366F1;
+  width: 67rem;
+  border-radius: 10px;
+  margin: 30px auto;
+  padding: 15px;
+}
